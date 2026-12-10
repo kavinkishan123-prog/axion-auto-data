@@ -1,0 +1,2 @@
+# AXION GitHub Automation Launcher uses only Python 3.8+ standard library modules.
+# No external PyPI packages are required for zero-configuration portability.

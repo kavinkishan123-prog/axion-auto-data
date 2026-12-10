@@ -1,0 +1,25 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# AXION logs, config backups & release archives
+logs/*.log
+config/backups/
+dist/
+*.zip
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+token.txt
