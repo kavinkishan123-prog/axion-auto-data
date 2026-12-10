@@ -1,0 +1,42 @@
+================================================================================
+ARIZEN TECH — AXION Git Automation System v2.0.0
+Developer: Arizen (Dev: Arizen)
+================================================================================
+
+1. HOW TO USE (FULL AUTO MODE — ACCOUNT & COUNT ONLY)
+--------------------------------------------------------------------------------
+Step 1: Extract this ZIP to any folder on Windows 10 or Windows 11.
+Step 2: Double-click `run.bat` (or run `.\run.bat` in PowerShell).
+Step 3: Everything installs & configures automatically with zero approvals:
+        - Missing Python / Git are installed automatically via winget.
+        - Browser opens once to sign in to your GitHub account (GCM).
+        - Git user.name & user.email are auto-configured from your GitHub profile.
+        - Local Git repo is initialized on `main` automatically.
+        - Enter a repository name (or press Enter for `axion-auto-data`) —
+          AXION automatically creates the repo on GitHub if it doesn't exist!
+        - Enter the commit count (or press Enter for 20).
+Step 4: AXION runs `main.py`, commits, and pushes to `origin/main` automatically.
+
+One-Line CLI Mode (zero prompts if already signed in):
+  .\run.bat --count 50 --repo my-repo
+
+Optional Flags:
+  .\run.bat --manual            Use full interactive manual prompts
+  .\run.bat --setup             Re-run manual configuration wizard
+  .\run.bat --switch-auth ssh   Switch between HTTPS and SSH
+  .\run.bat --check-only        Verify environment, auth, and repo only
+  .\run.bat --reset-config      Back up and reset config/*.cfg
+  .\run.bat --axion-help        Show all flags
+
+
+2. HOW TO TEST
+--------------------------------------------------------------------------------
+A. Run All Automated Unit Tests (32 tests):
+   python -m unittest discover -s tests -v
+
+B. Run Syntax Check:
+   python -m compileall -q launcher tests main.py
+
+C. Run Safe Live Environment & Auth Check (no changes committed/pushed):
+   .\run.bat --check-only --non-interactive
+================================================================================
